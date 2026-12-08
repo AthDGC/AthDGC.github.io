@@ -172,11 +172,6 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 </i> 
 <span class="menu-text"></span></a>
   </li>  
-  <li class="nav-item compact">
-    <a class="nav-link" href="https://doi.org/10.5281/zenodo.20439182"> <i class="bi bi-file-text" role="img" aria-label="Zenodo deposition (DOI 10.5281/zenodo.20439182)">
-</i> 
-<span class="menu-text"></span></a>
-  </li>  
 </ul>
           </div> <!-- /navcollapse -->
             <div class="quarto-navbar-tools">
@@ -232,7 +227,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
   <li><a href="#roadmap" id="toc-roadmap" class="nav-link" data-scroll-target="#roadmap">Roadmap</a></li>
   <li><a href="#funding" id="toc-funding" class="nav-link" data-scroll-target="#funding">Funding</a></li>
   </ul>
-<div class="toc-actions"><ul><li><a href="https://github.com/AthDGC/Diachronic-Linguistics-Platform/edit/main/tools.qmd" class="toc-action"><i class="bi bi-github"></i>Edit this page</a></li><li><a href="https://github.com/AthDGC/Diachronic-Linguistics-Platform/blob/main/tools.qmd" class="toc-action"><i class="bi empty"></i>View source</a></li></ul></div></nav>
+</nav>
     </div>
 <!-- main -->
 <main class="content" id="quarto-document-content">
@@ -258,7 +253,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 
 
 <p><strong>For all parts of this platform (site, tools, corpus, slides, launch report) please cite:</strong></p>
-<p>Lavidas, Nikolaos, Kiki Nikiforidou, Dag Haug, Leonid Kulikov, Vassiliki Geka, Vassileios Symeonidis, Theodoros Michalareas, Sofia Chionidi, Anastasia Tsiropina, Eleni Plakoutsi, and Evangelos Argyropoulos. 2026. <em>AthDGC: Athens Digital Glossa Chronos</em> (A platform of computational tools and a diachronic Greek treebank, with Indo-European parallels). Athens: National and Kapodistrian University of Athens. Zenodo (an open research-data repository hosted at CERN that mints permanent DOIs). <code>https://doi.org/10.5281/zenodo.20439182</code></p>
+<p>Lavidas, Nikolaos, Kiki Nikiforidou, Dag Haug, Leonid Kulikov, Vassiliki Geka, Vassileios Symeonidis, Theodoros Michalareas, Sofia Chionidi, Anastasia Tsiropina, Eleni Plakoutsi, and Evangelos Argyropoulos. 2026. <em>AthDGC: Athens Digital Glossa Chronos</em> (A platform of computational tools and a diachronic Greek treebank, with Indo-European parallels). Athens: National and Kapodistrian University of Athens. <code>https://athdgc.github.io</code></p>
 <p>The AthDGC platform provides <strong>two open deliverables in parallel</strong>: this <strong>computational toolkit for diachronic linguistics</strong> plus a PROIEL (the dependency-treebank (a collection of sentences whose grammatical structure has been analysed and stored) standard for early Indo-European languages, developed at Oslo) XML 2.0 (the file format that stores each sentence as a tree of word-by-word grammatical relations, developed at Oslo) diachronic Greek corpus. The toolkit is designed to work on the AthDGC corpus and on any other PROIEL XML 2.0 historical treebank. AthDGC publishes PROIEL XML 2.0 only, no CoNLL-U, no UD-flavoured export.</p>
 <p>All tools are open source (Apache-2.0 (a permissive open-source licence widely used for software) / MIT (a short permissive open-source licence) / GPL where the upstream license requires). All are documented for classroom use, from undergraduate to PhD level, so digital-humanities courses can adopt them without per-seat licensing.</p>
 <section id="at-a-glance" class="level2">
@@ -291,32 +286,32 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <tr class="odd">
 <td><code>athdgc-quarto/</code> (this site)</td>
 <td><strong>LIVE</strong></td>
-<td>public repo <code>Diachronic-Linguistics-Platform/athdgc-quarto/</code></td>
+<td>source repository <code>athdgc-quarto/</code></td>
 </tr>
 <tr class="even">
 <td><code>athdgclab-quarto/</code> (Working Papers)</td>
 <td><strong>LIVE</strong></td>
-<td>public repo <code>athdgclab/</code></td>
+<td>source repository <code>athdgclab/</code></td>
 </tr>
 <tr class="odd">
 <td><code>51_build_showcase_site.py</code> (showcase generator)</td>
 <td><strong>LIVE</strong></td>
-<td>public repo root</td>
+<td>source repository root</td>
 </tr>
 <tr class="even">
 <td><code>fix_corpus_data.py</code> (corpus-fix toolkit)</td>
 <td><strong>LIVE</strong></td>
-<td>public repo root</td>
+<td>source repository root</td>
 </tr>
 <tr class="odd">
 <td><code>46_to_proiel_xml.py</code> (Stanza → PROIEL XML 2.0)</td>
 <td><strong>LIVE</strong></td>
-<td>public repo root</td>
+<td>source repository root</td>
 </tr>
 <tr class="even">
 <td><code>47_annotate_inbox.sbatch</code> (Stanza on A100)</td>
 <td><strong>LIVE</strong></td>
-<td>public repo root</td>
+<td>source repository root</td>
 </tr>
 <tr class="odd">
 <td><code>tools/proiel_validate.py</code> (Gate G6 validator)</td>
@@ -399,16 +394,6 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <td>private during the v0.5 audit pass; public at the v0.5 release with weights</td>
 </tr>
 <tr class="odd">
-<td>Zenodo concept DOI <code>10.5281/zenodo.20439182</code></td>
-<td><strong>LIVE</strong></td>
-<td>v0.4.0 source-code snapshot minted 2026-05-29</td>
-</tr>
-<tr class="even">
-<td>GitHub <code>AthDGC/Diachronic-Linguistics-Platform</code></td>
-<td><strong>IN SETUP</strong></td>
-<td>source repository, private during the v0.5 audit pass; public at the v0.5 release</td>
-</tr>
-<tr class="odd">
 <td>GitHub <code>AthDGC/AthDGC.github.io</code></td>
 <td><strong>LIVE</strong></td>
 <td>public, deployed showcase</td>
@@ -422,7 +407,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <p>Beyond the tooling described on this page, the project operates a hosted PROIEL XML 2.0 annotation web platform at the National and Kapodistrian University of Athens, on which the AthDGC team performs and reviews the manual layer of PROIEL annotations on top of the Stanford Stanza pre-annotation pass.</p>
 <ul>
 <li><strong>PROIEL annotation interface</strong> (NKUA, team-access): <a href="https://dialing.enl.uoa.gr/proiel/" class="uri">https://dialing.enl.uoa.gr/proiel/</a></li>
-<li><strong>AthDGC corpus repository</strong> (closed-access GitHub, team-access during the v0.4 to v0.5 audit pass): <a href="https://github.com/AthDGC/athdgc-corpus" class="uri">https://github.com/AthDGC/athdgc-corpus</a></li>
+<li><strong>AthDGC corpus repository</strong> (closed-access GitHub, team-access during the v0.4 to v0.5 audit pass)</li>
 <li><strong>Per-language unique-identifier and metadata register</strong> (Google Sheets, one sheet per language, restricted): <a href="https://docs.google.com/spreadsheets/d/1MiXcxAedaHgdnj62q-zTQsS3Q4iGTyQU/edit?gid=997932237" class="uri">https://docs.google.com/spreadsheets/d/1MiXcxAedaHgdnj62q-zTQsS3Q4iGTyQU/edit?gid=997932237</a></li>
 </ul>
 <p>What is described below is the full vision of the toolkit. Where a module is not yet on the LIVE row of the matrix above, the section text describes the design as it will be released; the prose does not claim that the module is already installable today.</p>
@@ -479,7 +464,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 </section>
 <section id="what-we-release-open-source-on-github" class="level3">
 <h3 class="anchored" data-anchor-id="what-we-release-open-source-on-github">What we release (open source, on GitHub)</h3>
-<p>The LightSIDE-AthDGC fork lives at <a href="https://github.com/AthDGC/Diachronic-Linguistics-Platform/tree/main/tools/lightside-athdgc" class="uri">https://github.com/AthDGC/Diachronic-Linguistics-Platform/tree/main/tools/lightside-athdgc</a> (Apache-2.0 for the AthDGC adapters; BSD as inherited from the upstream LightSIDE licence). What's in the directory:</p>
+<p>The LightSIDE-AthDGC fork lives in <code>tools/lightside-athdgc/</code> (Apache-2.0 for the AthDGC adapters; BSD as inherited from the upstream LightSIDE licence). What's in the directory:</p>
 <ul>
 <li><code>tools/athdgc_to_lightside_syntax.py</code>, the syntactic-feature export script.</li>
 <li><code>tools/lightside-athdgc/</code>, the LightSIDE fork patches: feature plugins for PROIEL arcs, frames, and morphology.</li>
@@ -639,7 +624,7 @@ LIMIT 100</code></pre>
 </section>
 <section id="quarto-template-pack" class="level2">
 <h2 class="anchored" data-anchor-id="quarto-template-pack">Quarto template pack</h2>
-<p>The site you are reading is generated from a Quarto pack (<a href="https://github.com/AthDGC/Diachronic-Linguistics-Platform/tree/main/athdgc-quarto"><code>athdgc-quarto</code></a>) that is itself open source. It produces, from one source per page:</p>
+<p>The site you are reading is generated from a Quarto pack (<code>athdgc-quarto</code>). It produces, from one source per page:</p>
 <ul>
 <li>HTML website</li>
 <li>PDF article (via xetex)</li>
@@ -653,9 +638,7 @@ LIMIT 100</code></pre>
 </section>
 <section id="get-the-tools" class="level2">
 <h2 class="anchored" data-anchor-id="get-the-tools">Get the tools</h2>
-<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb4"><pre class="sourceCode bash code-with-copy"><code class="sourceCode bash"><span id="cb4-1"><a href="#cb4-1" aria-hidden="true" tabindex="-1"></a><span class="fu">git</span> clone https://github.com/AthDGC/Diachronic-Linguistics-Platform</span>
-<span id="cb4-2"><a href="#cb4-2" aria-hidden="true" tabindex="-1"></a><span class="bu">cd</span> Diachronic-Linguistics-Platform</span>
-<span id="cb4-3"><a href="#cb4-3" aria-hidden="true" tabindex="-1"></a><span class="fu">ls</span> tools/   <span class="co"># all the modules described above</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<p>The source code is released at v0.5 through <a href="https://github.com/AthDGC" class="uri">https://github.com/AthDGC</a>.</p>
 <p>License: Apache-2.0 (except where upstream tools require otherwise; see each tool's <code>LICENSE</code>).</p>
 </section>
 <section id="open-source-license-matrix-repo-map" class="level2">
@@ -675,97 +658,97 @@ LIMIT 100</code></pre>
 <td><code>tools/lightside-athdgc/</code></td>
 <td>BSD-3-Clause + Apache-2.0</td>
 <td>Upstream LightSIDE is BSD-3</td>
-<td><code>Diachronic-Linguistics-Platform/tools/lightside-athdgc/</code></td>
+<td><code>tools/lightside-athdgc/</code></td>
 </tr>
 <tr class="even">
 <td><code>tools/athdgc_to_lightside_syntax.py</code></td>
 <td>Apache-2.0</td>
 <td>-</td>
-<td><code>Diachronic-Linguistics-Platform/tools/</code></td>
+<td><code>tools/</code></td>
 </tr>
 <tr class="odd">
 <td><code>tools/athdgc_to_lightside.py</code></td>
 <td>Apache-2.0</td>
 <td>-</td>
-<td><code>Diachronic-Linguistics-Platform/tools/</code></td>
+<td><code>tools/</code></td>
 </tr>
 <tr class="even">
 <td><code>tools/proiel_export/</code></td>
 <td>Apache-2.0</td>
 <td>PROIEL XML 2.0 schema by Oslo</td>
-<td><code>Diachronic-Linguistics-Platform/tools/proiel_export/</code></td>
+<td><code>tools/proiel_export/</code></td>
 </tr>
 <tr class="odd">
 <td><code>tools/proiel_validate.py</code> (v0.5)</td>
 <td>Apache-2.0</td>
 <td>-</td>
-<td><code>Diachronic-Linguistics-Platform/tools/</code></td>
+<td><code>tools/</code></td>
 </tr>
 <tr class="even">
 <td><code>tools/arg_structure.py</code></td>
 <td>Apache-2.0</td>
 <td>-</td>
-<td><code>Diachronic-Linguistics-Platform/tools/</code></td>
+<td><code>tools/</code></td>
 </tr>
 <tr class="odd">
 <td><code>tools/fix_corpus_data.py</code></td>
 <td>Apache-2.0</td>
 <td>-</td>
-<td><code>Diachronic-Linguistics-Platform/tools/</code></td>
+<td><code>tools/</code></td>
 </tr>
 <tr class="even">
 <td><code>tools/valency_db.py</code> (v0.5)</td>
 <td>Apache-2.0</td>
 <td>-</td>
-<td><code>Diachronic-Linguistics-Platform/tools/</code></td>
+<td><code>tools/</code></td>
 </tr>
 <tr class="odd">
 <td><code>tools/stanza-finetune/</code></td>
 <td>Apache-2.0</td>
 <td>Stanford Stanza (Stanford's open-source Python workflow that automatically tags, lemmatises, and parses sentences) is Apache-2.0</td>
-<td><code>Diachronic-Linguistics-Platform/tools/stanza-finetune/</code></td>
+<td><code>tools/stanza-finetune/</code></td>
 </tr>
 <tr class="even">
 <td><code>tools/build_cwb_index.sh</code></td>
 <td>GPL-3.0 (the GNU General Public License version 3, a copyleft open-source licence)</td>
 <td>Upstream CWB is GPL</td>
-<td><code>Diachronic-Linguistics-Platform/tools/</code></td>
+<td><code>tools/</code></td>
 </tr>
 <tr class="odd">
 <td><code>tools/cwb-recipes/</code></td>
 <td>CC-BY-4.0</td>
 <td>-</td>
-<td><code>Diachronic-Linguistics-Platform/tools/cwb-recipes/</code></td>
+<td><code>tools/cwb-recipes/</code></td>
 </tr>
 <tr class="even">
 <td><code>tools/showcase/</code> (51_build_showcase_site.py)</td>
 <td>Apache-2.0</td>
 <td>-</td>
-<td><code>Diachronic-Linguistics-Platform/tools/showcase/</code></td>
+<td><code>tools/showcase/</code></td>
 </tr>
 <tr class="odd">
 <td><code>athdgc-quarto/</code> (this site)</td>
 <td>MIT</td>
 <td>-</td>
-<td><code>Diachronic-Linguistics-Platform/athdgc-quarto/</code></td>
+<td><code>athdgc-quarto/</code></td>
 </tr>
 <tr class="even">
 <td><code>tools/retranslation-browser/</code> (v0.5)</td>
 <td>Apache-2.0</td>
 <td>-</td>
-<td><code>Diachronic-Linguistics-Platform/tools/retranslation-browser/</code></td>
+<td><code>tools/retranslation-browser/</code></td>
 </tr>
 <tr class="odd">
 <td><code>tools/retelling-explorer/</code> (v0.5)</td>
 <td>Apache-2.0</td>
 <td>-</td>
-<td><code>Diachronic-Linguistics-Platform/tools/retelling-explorer/</code></td>
+<td><code>tools/retelling-explorer/</code></td>
 </tr>
 <tr class="even">
 <td><code>tools/neo4j-align-viewer/</code></td>
 <td>MIT</td>
 <td>Neo4j Browser is APL-2.0</td>
-<td><code>Diachronic-Linguistics-Platform/tools/neo4j-align-viewer/</code></td>
+<td><code>tools/neo4j-align-viewer/</code></td>
 </tr>
 <tr class="odd">
 <td>Stanza checkpoints <code>athdgc/grc_byz_proiel</code>, <code>grc_lbem_proiel</code>, <code>grc_mod_proiel</code></td>
@@ -777,7 +760,7 @@ LIMIT 100</code></pre>
 <td><strong>Corpus samples</strong> (this site)</td>
 <td>CC-BY-4.0</td>
 <td>-</td>
-<td>Zenodo: <code>10.5281/zenodo.20439182</code></td>
+<td><a href="https://athdgc.github.io/samples.html">Samples page</a></td>
 </tr>
 <tr class="odd">
 <td><strong>Corpus partitions</strong> (v0.5 onwards)</td>
@@ -789,8 +772,8 @@ LIMIT 100</code></pre>
 </table>
 <section id="access-during-the-v0.5-audit-pass" class="level3">
 <h3 class="anchored" data-anchor-id="access-during-the-v0.5-audit-pass">Access during the v0.5 audit pass</h3>
-<p>The source repository <code>AthDGC/Diachronic-Linguistics-Platform</code> and the three Hugging Face model repositories <code>AthDGC/grc_byz_proiel</code>, <code>AthDGC/grc_lbem_proiel</code>, <code>AthDGC/grc_mod_proiel</code> are <strong>private during the v0.5 audit pass</strong>. They become public at the v0.5 release, when the consolidated <code>tools/</code> directory is in place and the Stanza weights are uploaded. The PyPI package <code>athdgc-tools</code> resolves today as a stub release <code>0.4.0.dev0</code>; the full toolkit replaces the stub at v0.5.</p>
-<p>The curated samples on this site (the Samples page), the launch report (this data paper), the Working Paper deposition packet, and the Zenodo source-code snapshot of v0.4.0 remain public throughout.</p>
+<p>The source repository and the three Hugging Face model repositories <code>AthDGC/grc_byz_proiel</code>, <code>AthDGC/grc_lbem_proiel</code>, <code>AthDGC/grc_mod_proiel</code> are <strong>private during the v0.5 audit pass</strong>. They become public at the v0.5 release, when the consolidated <code>tools/</code> directory is in place and the Stanza weights are uploaded. The PyPI package <code>athdgc-tools</code> resolves today as a stub release <code>0.4.0.dev0</code>; the full toolkit replaces the stub at v0.5.</p>
+<p>The curated samples on this site (the Samples page), the launch report (this data paper) and the Working Paper deposition packet remain public throughout.</p>
 <div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb5"><pre class="sourceCode bash code-with-copy"><code class="sourceCode bash"><span id="cb5-1"><a href="#cb5-1" aria-hidden="true" tabindex="-1"></a><span class="co"># core toolkit</span></span>
 <span id="cb5-2"><a href="#cb5-2" aria-hidden="true" tabindex="-1"></a><span class="ex">pip</span> install athdgc-tools                    <span class="co"># Apache-2.0, Python 3.11+ (stub until v0.5)</span></span>
 <span id="cb5-3"><a href="#cb5-3" aria-hidden="true" tabindex="-1"></a></span>
@@ -800,24 +783,21 @@ LIMIT 100</code></pre>
 <span id="cb5-7"><a href="#cb5-7" aria-hidden="true" tabindex="-1"></a><span class="ex">python</span> <span class="at">-c</span> <span class="st">"import stanza; stanza.download('grc', package='athdgc_mod_proiel')"</span></span>
 <span id="cb5-8"><a href="#cb5-8" aria-hidden="true" tabindex="-1"></a></span>
 <span id="cb5-9"><a href="#cb5-9" aria-hidden="true" tabindex="-1"></a><span class="co"># LightSIDE-AthDGC patch (on top of an existing LightSIDE install)</span></span>
-<span id="cb5-10"><a href="#cb5-10" aria-hidden="true" tabindex="-1"></a><span class="fu">git</span> clone https://github.com/AthDGC/Diachronic-Linguistics-Platform</span>
-<span id="cb5-11"><a href="#cb5-11" aria-hidden="true" tabindex="-1"></a><span class="bu">cd</span> Diachronic-Linguistics-Platform/tools/lightside-athdgc</span>
+<span id="cb5-10"><a href="#cb5-10" aria-hidden="true" tabindex="-1"></a><span class="co"># from tools/lightside-athdgc in the source release (v0.5)</span></span>
 <span id="cb5-12"><a href="#cb5-12" aria-hidden="true" tabindex="-1"></a><span class="ex">./apply_patches.sh</span> /path/to/your/LightSIDE</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 </section>
 <section id="where-it-all-lives" class="level3">
 <h3 class="anchored" data-anchor-id="where-it-all-lives">Where it all lives</h3>
 <ul>
-<li><strong>Source code</strong>: <a href="https://github.com/AthDGC/Diachronic-Linguistics-Platform" class="uri">https://github.com/AthDGC/Diachronic-Linguistics-Platform</a></li>
+<li><strong>Source code</strong>: <a href="https://github.com/AthDGC" class="uri">https://github.com/AthDGC</a> (public at v0.5)</li>
 <li><strong>Stanza checkpoints + tokenisers</strong>: <a href="https://huggingface.co/AthDGC" class="uri">https://huggingface.co/AthDGC</a> (three model repos live with provisional v0.5 READMEs; weights at v0.5)</li>
 <li><strong>PyPI (the Python Package Index, the central archive that pip downloads packages from) package</strong>: <a href="https://pypi.org/project/athdgc-tools/" class="uri">https://pypi.org/project/athdgc-tools/</a> (stub <code>0.4.0.dev0</code>; full toolkit at v0.5)</li>
-<li><strong>Corpus samples + release DOIs</strong>: <a href="https://doi.org/10.5281/zenodo.20439182" class="uri">https://doi.org/10.5281/zenodo.20439182</a> (concept DOI (a Digital Object Identifier that always points to the latest version of a deposited record); version-specific DOIs on the Zenodo "Versions" tab)</li>
-<li><strong>Quarto template pack</strong>: <a href="https://github.com/AthDGC/Diachronic-Linguistics-Platform/tree/main/athdgc-quarto" class="uri">https://github.com/AthDGC/Diachronic-Linguistics-Platform/tree/main/athdgc-quarto</a></li>
-<li><strong>Issues + PRs</strong>: <a href="https://github.com/AthDGC/Diachronic-Linguistics-Platform/issues" class="uri">https://github.com/AthDGC/Diachronic-Linguistics-Platform/issues</a></li>
+<li><strong>Corpus samples</strong>: <a href="https://athdgc.github.io/samples.html" class="uri">https://athdgc.github.io/samples.html</a></li>
 </ul>
 </section>
 <section id="repository-structure" class="level3">
 <h3 class="anchored" data-anchor-id="repository-structure">Repository structure</h3>
-<pre><code>Diachronic-Linguistics-Platform/
+<pre><code>.
 |-- LICENSE                            Apache-2.0 (root)
 |-- tools/
 |   |-- LICENSE-LightSIDE              BSD-3-Clause (upstream)
@@ -857,9 +837,9 @@ LIMIT 100</code></pre>
 </section>
 <section id="citation" class="level2">
 <h2 class="anchored" data-anchor-id="citation">Citation</h2>
-<p>If you use any AthDGC tool in your research, please cite the corpus DOI and the tool explicitly:</p>
+<p>If you use any AthDGC tool in your research, please cite the project and the tool explicitly:</p>
 <blockquote class="blockquote">
-<p>Lavidas, Nikolaos, Kiki Nikiforidou, Dag Haug, Leonid Kulikov, Vassiliki Geka, Vassileios Symeonidis, Theodoros Michalareas, Sofia Chionidi, Anastasia Tsiropina, Eleni Plakoutsi, and Evangelos Argyropoulos. 2026. <em>AthDGC: Athens Digital Glossa Chronos</em>. National and Kapodistrian University of Athens. Zenodo. <a href="https://doi.org/10.5281/zenodo.20439182">10.5281/zenodo.20439182</a>.</p>
+<p>Lavidas, Nikolaos, Kiki Nikiforidou, Dag Haug, Leonid Kulikov, Vassiliki Geka, Vassileios Symeonidis, Theodoros Michalareas, Sofia Chionidi, Anastasia Tsiropina, Eleni Plakoutsi, and Evangelos Argyropoulos. 2026. <em>AthDGC: Athens Digital Glossa Chronos</em>. National and Kapodistrian University of Athens. <a href="https://athdgc.github.io" class="uri">https://athdgc.github.io</a>.</p>
 </blockquote>
 </section>
 <section id="roadmap" class="level2">
@@ -1288,9 +1268,8 @@ LIMIT 100</code></pre>
 </div>   
     <div class="nav-footer-center">
 <p>Funded by HFRI (Project No. 20577) - Greece 2.0 NRRP</p>
-<div class="toc-actions d-sm-block d-md-none"><ul><li><a href="https://github.com/AthDGC/Diachronic-Linguistics-Platform/edit/main/tools.qmd" class="toc-action"><i class="bi bi-github"></i>Edit this page</a></li><li><a href="https://github.com/AthDGC/Diachronic-Linguistics-Platform/blob/main/tools.qmd" class="toc-action"><i class="bi empty"></i>View source</a></li></ul></div></div>
+</div>
     <div class="nav-footer-right">
-<p><a href="https://doi.org/10.5281/zenodo.20439182">10.5281/zenodo.20439182</a></p>
 </div>
   </div>
 <div class="wswu" style="display:flex;justify-content:center;align-items:center;gap:.6rem;width:100%;flex-basis:100%;grid-column:1/-1;box-sizing:border-box;padding:.9rem 1rem;margin:0;font-size:1rem;line-height:1.4;letter-spacing:.04em;text-align:center"><svg width="39" height="26" viewBox="0 0 3 2" role="img" aria-label="Flag of Ukraine" style="flex:none;width:39px;height:26px;max-width:none;margin:0"><rect width="3" height="1" fill="#0057B7"/><rect y="1" width="3" height="1" fill="#FFD700"/></svg><span>#WeStandWithUkraine</span></div>
